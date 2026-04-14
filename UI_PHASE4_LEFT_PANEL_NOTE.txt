@@ -1,0 +1,8 @@
+Modified Phase 4 sidebar and right-panel behavior:
+- Left panel order: Dashboard, Current Herd, Archives, Herd Analytics, Add Animal
+- App renamed to DairyScope
+- Tagline changed to Smart Eyes for Your Smart Herd
+- Initial right panel shows operational snapshot only
+- Dashboard shows overview cards/widgets
+- Current Herd and Archives now use left-panel sex submenus
+- Herd Analytics opens analytical summary
